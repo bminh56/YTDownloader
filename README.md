@@ -1,6 +1,6 @@
-# YT GPUI Downloader (Windows)
+# YTDownloader
 
-Ứng dụng tải video và âm thanh YouTube cho Windows, viết bằng **Rust + GPUI**, ưu tiên gọn nhẹ dạng **portable** và cấu hình tập trung trong 1 file `config.json`.
+Ứng dụng tải video và âm thanh YouTube cho Windows, viết bằng **Rust + egui**, ưu tiên gọn nhẹ dạng **portable**.
 
 ## Tính năng chính
 
@@ -25,8 +25,8 @@
 Đặt các file công cụ vào thư mục `tools/` nằm cạnh file `.exe`:
 
 ```text
-yt-gpui-win/
-├── yt-gpui-win.exe
+YTDownloader/
+├── YTDownloader.exe
 ├── config.json          # Tự tạo khi chạy lần đầu
 └── tools/
     ├── yt-dlp.exe
